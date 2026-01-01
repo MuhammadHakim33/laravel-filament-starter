@@ -1,59 +1,118 @@
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
 
-## About Laravel
+# Laravel 12 Filament Starter
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A clean and minimal **Laravel 12 fullstack starter** with **Filament Admin Panel**, designed to help developers quickly bootstrap internal tools, admin dashboards, or MVP backends without unnecessary complexity.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+This project focuses on **clarity, simplicity, and fast setup**, not feature overload.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-## Learning Laravel
+## Features
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+* Laravel 12
+* Authentication (login & logout)
+* Simple role system (`admin`, `user`)
+* Filament Admin Panel
+* Post management (CRUD)
+* Database seeders (admin user)
+* Clean and understandable structure
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-## Laravel Sponsors
+## Tech Stack
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+* PHP 8.2+
+* Laravel 12
+* Filament
+* MySQL
 
-### Premium Partners
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
 
-## Contributing
+## Installation
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+1. Clone the repository
+2. Install dependencies
+3. Copy environment file and configure database
+4. Run migrations and seeders
+5. Start the local server
 
-## Code of Conduct
+After installation, the application should be ready to use.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-## Security Vulnerabilities
+## Admin Access
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+An admin account is created automatically using database seeders.
+The admin panel is intended for internal or trusted use only.
+
+
+## Role System (Important Note)
+
+This project includes a **simple role column** in the users table.
+
+Currently:
+
+* Role-based authorization is **not enforced at every route or action**
+* The role system is intentionally minimal
+
+This starter is meant to be **extended** based on your project needs.
+
+If you require:
+
+* Fine-grained permissions
+* Policies and gates
+* Advanced access control
+
+You are encouraged to implement them on top of this foundation.
+
+---
+
+## Posts Module
+
+The `Post` model is used as the main example resource.
+
+Fields:
+
+* Title
+* Slug
+* Content
+* Status (draft / published)
+
+This module demonstrates how to structure CRUD features using Filament.
+
+
+## Intended Use Cases
+
+* Admin dashboards
+* Internal tools
+* MVP backends
+* Learning Filament + Laravel 12
+* Starter for freelance or personal projects
+
+This project is **not** intended to be a full CMS or SaaS out of the box.
+
+
+## Customization
+
+You are free to:
+
+* Rename models
+* Add new modules
+* Extend authorization
+* Modify UI and styling
+
+Think of this repository as a **starting point**, not a final product.
+
+
+## Support & Contribution
+
+If this project saves you time or helps you build something useful, you may support it via donation.
+
+Contribution, issues, and pull requests are welcome.
+
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+This project is open-source and available under the MIT License.
+
+You are free to use it for personal or commercial projects.
+
